@@ -1,0 +1,26 @@
+![](https://github.com/Guppi4/Ex3_python/blob/main/Java.jpeg?raw=true)
+# Java test
+|  | Nodes:10  Edges:80  | Nodes:100 Edges:800 | Nodes:1000 Edges:800  | Nodes:10000 Edges:8000  | Nodes:20000 Edges:160000  | Nodes:30000 Edges:240000 |
+| --- | --- | --- | --- | --- | --- | ---|
+| shortest_path | 0| 0 | 0|0 | 0|0 |
+| connected_component | 0 |0 |0 |0 |0 |0 |
+| connected_components | 0 |0 | 0|0 |0 |0 |
+
+
+![](https://github.com/Guppi4/Ex3_python/blob/main/3.jpg?raw=true)
+# Python test
+|  | Nodes:10  Edges:80  | Nodes:100 Edges:800 | Nodes:1000 Edges:800  | Nodes:10000 Edges:8000  | Nodes:20000 Edges:160000  | Nodes:30000 Edges:240000 |
+| --- | --- | --- | --- | --- | --- | ---|
+| shortest_path | 0| 0 | 0|0 | 0|0 |
+| connected_component | 0 |0 |0 |0 |0 |0 |
+| connected_components | 0 |0 | 0|0 |0 |0 |
+
+
+
+![](https://github.com/Guppi4/Ex3_python/blob/main/networkx_project_page_banner_450x254_0.png?raw=true)
+# Networkx test
+|  | Nodes:10  Edges:80  | Nodes:100 Edges:800 | Nodes:1000 Edges:800  | Nodes:10000 Edges:8000  | Nodes:20000 Edges:160000  | Nodes:30000 Edges:240000 |
+| --- | --- | --- | --- | --- | --- | ---|
+| shortest_path | 0| 0 | 0|0 | 0|0 |
+| connected_component | 0 |0 |0 |0 |0 |0 |
+| connected_components | 0 |0 | 0|0 |0 |0 |
