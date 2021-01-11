@@ -1,3 +1,8 @@
+## computer configuration
+>*Operation system:* Microsoft Windows 10 HOME
+>>RAM Memory: RAM 8GB
+>>>Processor: Intel(R) Core(TM) i7-8550U @ 1.80GHz, 1992 Mhz, 4 Core(s)
+
 ![](https://github.com/Guppi4/Ex3_python/blob/main/Java.jpeg?raw=true)
 # Java test
 |  | Nodes:10  Edges:80  | Nodes:100 Edges:800 | Nodes:1000 Edges:800  | Nodes:10000 Edges:8000  | Nodes:20000 Edges:160000  | Nodes:30000 Edges:240000 |
