@@ -1,5 +1,5 @@
 
-## Directed Weighted Graph Algorithms
+## Directed Weighted Graph Algorithms and Graph
 
 
 
