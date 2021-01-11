@@ -9,7 +9,7 @@
 | --- | --- | --- | --- | --- | --- | ---|
 | shortest_path | 0| 0 | 0|0 | 0|0 |
 | connected_component | 0 |0 |0 |0 |0 |0 |
-| connected_components | 0.02 s |0.01 s |0.064 s |1.12 |2.75 s |3.48 s |
+| connected_components | 0.002 s |0.001 s |0.064 s |1.12 s |2.75 s |3.48 s |
 
 
 ![](https://github.com/Guppi4/Ex3_python/blob/main/3.jpg?raw=true)
