@@ -1,7 +1,7 @@
 ## computer configuration
 >*Operation system:* Microsoft Windows 10 HOME
 >>RAM Memory: RAM 8GB
->>>Processor: Intel(R) Core(TM) i7-8550U @ 1.80GHz, 1992 Mhz, 4 Core(s)
+>>>Processor: Intel(R) Core(TM) i5-8265U @ 1.6GHz,  3 Core(s)
 
 ![](https://github.com/Guppi4/Ex3_python/blob/main/Java.jpeg?raw=true)
 # Java test
