@@ -13,7 +13,7 @@
 >>###### 3 get_neighbors(self):
 
 ##### data structure for this class is Dictionary because each vertices has a unique key and this allows us retrieve information faster.
->###### DiGraph_DS has  main functions:
+>###### DiGraph has  main functions:
 >>###### 1 *getNode* receives integer, return vertice if he exist in graph.
 >>###### 2 *getEdge* receives 2 integer keys , return value of edge if exist edge else return -1.
 >>###### 3 *addNode* receives integer, create vertice and adds to grap.
