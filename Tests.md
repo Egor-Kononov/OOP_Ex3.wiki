@@ -18,7 +18,7 @@
 | --- | --- | --- | --- | --- | --- | ---|
 | shortest_path | 0| 0 | 0|0 | 0|0 |
 | connected_component | 0 |0 |0 |0 |0 |0 |
-| connected_components | 0 |0 | 0|0 |0 |0 |
+| connected_components | 0.007 s |0.004 s  | 0.066 s |3.551 s  |14.772 s  |33.27 s  |
 
 
 
