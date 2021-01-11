@@ -25,7 +25,7 @@
 >>###### 9 all_in_edges_of_node(self, id1: int) -> dict:
 
 #### class GraphAlgo disigned to work with a graph
-> ###### GraphAlgo has 8 main functions:
+> ###### GraphAlgo has 7 main functions:
 >> ###### 1 getGraph return all vertices of graph.
 >> ###### 2 shortestPath receives source key and destanation key, return shortest path using an algorithm(https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 >> ###### 3 save, return true if managed to create a file using data format Json
