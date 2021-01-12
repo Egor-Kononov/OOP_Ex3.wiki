@@ -17,8 +17,8 @@
 |  | Nodes:10  Edges:80  | Nodes:100 Edges:800 | Nodes:1000 Edges:800  | Nodes:10000 Edges:8000  | Nodes:20000 Edges:160000  | Nodes:30000 Edges:240000 |
 | --- | --- | --- | --- | --- | --- | ---|
 | shortest_path | 0.0 s| 0.0 s |0.002 s|0.054 |0.104 s|0.083 s |
-| connected_component | 0.0 s  |0.00099 s |0.033 s |2.56 s |11.248 s  |27.10 s |
-| connected_components | 0.007 s |0.004 s  | 0.066 s |3.551 s  |14.772 s  |33.27 s  |
+| connected_component | 0.0 s  |0.0009 s |0.013 s |0.163 s |0.422 s  |0.692 s |
+| connected_components | 0.0 s |0.002 s  | 0.013 s |0.175 s  |0.435 s  |0.704 s  |
 
 
 
